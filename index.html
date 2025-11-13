@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pakistan Quiz Adventure! 🇵🇰</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Welcome Screen -->
+        <div id="welcome-screen" class="screen active">
+            <div class="welcome-content">
+                <div class="flag-animation">
+                    <div class="flag-pole"></div>
+                    <div class="flag">
+                        <div class="flag-white-stripe"></div>
+                        <div class="flag-green">
+                            <div class="flag-crescent"></div>
+                            <div class="flag-star"></div>
+                        </div>
+                    </div>
+                </div>
+                <h1>🇵🇰 Pakistan Quiz Adventure! 🇵🇰</h1>
+                <p class="subtitle">Learn about Pakistan in a fun way!</p>
+                <div class="player-info">
+                    <input type="text" id="player-name" placeholder="Enter your name" maxlength="20">
+                    <select id="difficulty" aria-label="Select difficulty">
+                        <option value="easy" selected>Easy (7–10)</option>
+                        <option value="medium">Medium (10–15)</option>
+                        <option value="hard">Hard (15–18)</option>
+                    </select>
+                    <button id="start-btn" class="btn-primary">Start Quiz!</button>
+                </div>
+                <div class="features">
+                    <div class="feature">
+                        <span class="emoji">🎯</span>
+                        <span>Fun Questions</span>
+                    </div>
+                    <div class="feature">
+                        <span class="emoji">🏆</span>
+                        <span>Earn Points</span>
+                    </div>
+                    <div class="feature">
+                        <span class="emoji">🌟</span>
+                        <span>Learn & Play</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="quiz-info">
+                    <span class="question-counter">Question <span id="current-question">1</span> of <span id="total-questions">10</span></span>
+                    <span class="score">Score: <span id="current-score">0</span></span>
+                </div>
+            </div>
+            
+            <div class="question-container">
+                <h2 id="question-text"></h2>
+                <div class="options-container" id="options-container">
+                    <!-- Options will be populated here -->
+                </div>
+            </div>
+
+            <div class="quiz-controls">
+                <button id="next-btn" class="btn-secondary" disabled>Next Question</button>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="results-screen" class="screen">
+            <div class="results-content">
+                <h1>🎉 Quiz Complete! 🎉</h1>
+                <div class="player-result">
+                    <h2>Great job, <span id="final-player-name"></span>!</h2>
+                    <div class="score-display">
+                        <div class="final-score">
+                            <span class="score-number" id="final-score">0</span>
+                            <span class="score-label">points</span>
+                        </div>
+                        <div class="score-percentage">
+                            <span id="score-percentage">0</span>% correct
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="achievement" id="achievement">
+                    <!-- Achievement will be shown here -->
+                </div>
+
+                <div class="results-actions">
+                    <button id="play-again-btn" class="btn-primary">Play Again!</button>
+                    <button id="review-btn" class="btn-secondary">Review Answers</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Review Screen -->
+        <div id="review-screen" class="screen">
+            <div class="review-header">
+                <h1>📝 Answer Review</h1>
+                <button id="back-to-results" class="btn-secondary">← Back to Results</button>
+            </div>
+            <div class="review-container" id="review-container">
+                <!-- Review content will be populated here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
